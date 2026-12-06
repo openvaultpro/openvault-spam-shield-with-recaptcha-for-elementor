@@ -6,7 +6,7 @@
 
 Google reCAPTCHA (v2 checkbox, v2 invisible or v3) for Elementor Pro v4 (atomic) forms, verified on the server.
 
-**[Install from wordpress.org](https://wordpress.org/plugins/openvault-spam-shield-with-recaptcha-for-elementor/)** · [Plugin page and docs](https://openvault.pro/plugins/openvault-spam-shield-with-recaptcha-for-elementor?utm_source=github&utm_medium=readme&utm_campaign=openvault-spam-shield-with-recaptcha-for-elementor) · [All OpenVault plugins](https://openvault.pro/plugins?utm_source=github&utm_medium=readme&utm_campaign=openvault-spam-shield-with-recaptcha-for-elementor)
+**[Install from wordpress.org](https://wordpress.org/plugins/openvault-spam-shield-with-recaptcha-for-elementor/)** · [Plugin page and docs](https://openvault.pro/plugins/openvault-spam-shield-with-recaptcha-for-elementor?utm_source=github&utm_medium=readme&utm_campaign=openvault-spam-shield-with-recaptcha-for-elementor) · [All OpenVault plugins](https://openvault.pro/plugins?utm_source=github&utm_medium=readme&utm_campaign=openvault-spam-shield-with-recaptcha-for-elementor) · [Reviews](https://wordpress.org/support/plugin/openvault-spam-shield-with-recaptcha-for-elementor/reviews/) · [Support forum](https://wordpress.org/support/plugin/openvault-spam-shield-with-recaptcha-for-elementor/)
 
 ## Description
 
@@ -54,6 +54,8 @@ Nothing is blocked: forms keep working without protection until you add the keys
 - **[OpenVault Pro](https://openvault.pro/pricing?utm_source=github&utm_medium=readme&utm_campaign=openvault-spam-shield-with-recaptcha-for-elementor)**: every plugin in the catalogue, updated from your WordPress dashboard.
 - **[AI Alt Text & Image Renamer](https://openvault.pro/plugins/openvault-ai-image-renamer?utm_source=github&utm_medium=readme&utm_campaign=openvault-spam-shield-with-recaptcha-for-elementor)**: alt text and SEO filenames for your media library, written by a vision model (OpenAI, Anthropic or Gemini). Free + Pro.
 - **[AI Translator for WPML](https://openvault.pro/plugins/openvault-ai-translator-for-wpml?utm_source=github&utm_medium=readme&utm_campaign=openvault-spam-shield-with-recaptcha-for-elementor)**: translate your WordPress site with AI through WPML, with translation memory and cost per language.
+
+Also on wordpress.org: [Cloudflare Turnstile for Elementor Forms](https://wordpress.org/plugins/openvault-human-check-for-elementor-forms/), [Mega Menu for Elementor](https://wordpress.org/plugins/openvault-mega-menu-for-elementor/).
 
 The changelog is in [readme.txt](readme.txt). Issues and pull requests are welcome.
 

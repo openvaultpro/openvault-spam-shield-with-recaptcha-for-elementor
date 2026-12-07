@@ -26,11 +26,11 @@ Requires Elementor Pro with v4 atomic forms. Settings live in *Settings > Spam S
 
 ## Screenshots
 
-![](.github/assets/screenshot-1.png)
+![An Elementor v4 form protected by reCAPTCHA v3: no badge, just Google's legal notice under the button.](.github/assets/screenshot-1.png)
+*An Elementor v4 form protected by reCAPTCHA v3: no badge, just Google's legal notice under the button.*
 
-
-![](.github/assets/screenshot-2.png)
-
+![Settings screen: version, keys, score threshold and action.](.github/assets/screenshot-2.png)
+*Settings screen: version, keys, score threshold and action.*
 
 ## Installation
 
